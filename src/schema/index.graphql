@@ -1,0 +1,25 @@
+type Query {
+  states: [State!]!
+  cities(stateId: ID!): [City!]!
+  metrics(stateId: ID, cityId: ID, year: Int!): [GeoMetricPoint!]!
+}
+
+type State {
+  id: ID!
+  name: String!
+}
+
+type City {
+  id: ID!
+  name: String!
+  stateId: ID!
+  lat: Float!
+  lng: Float!
+}
+
+type GeoMetricPoint {
+  id: ID!
+  lat: Float!
+  lng: Float!
+  value: Int!
+}

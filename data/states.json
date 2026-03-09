@@ -1,0 +1,22 @@
+[
+  {
+    "id": "06",
+    "name": "California",
+    "statefp": "06"
+  },
+  {
+    "id": "12",
+    "name": "Florida",
+    "statefp": "12"
+  },
+  {
+    "id": "36",
+    "name": "New York",
+    "statefp": "36"
+  },
+  {
+    "id": "48",
+    "name": "Texas",
+    "statefp": "48"
+  }
+]
